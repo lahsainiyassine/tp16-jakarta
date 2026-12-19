@@ -10,3 +10,9 @@
 ./mvnw clean package
 docker compose up -d --build
 ```
+
+## Capture d'écran d'exécution
+
+Commande exécutée : `.\mvnw.cmd package`
+
+![Capture d'exécution - tp16-jakarta](screenshots/execution.png)
